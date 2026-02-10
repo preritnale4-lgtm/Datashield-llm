@@ -1,0 +1,6 @@
+name,email,phone,aadhaar,pan,card,password,address
+Rahul Sharma,rahul.sharma@gmail.com,+91-9876543210,2345 6789 0123,ABCDE1234F,4111-1111-1111-1111,password=MySecret@99,12 MG Road Bangalore
+Priya Patel,priya.patel@yahoo.com,+91-8765432109,3456 7890 1234,FGHIJ5678K,5500-0000-0000-0004,api_key=sk-live-abc123xyz,45 Nehru Nagar Mumbai
+Amit Kumar,amit.kumar@outlook.com,+44-2071234567,4567 8901 2345,KLMNO9012P,3400-0000-0000-009,secret=TopSecretPass!,78 Park Avenue Delhi
+Sneha Reddy,sneha.reddy@proton.me,+1-4155551234,5678 9012 3456,QRSTU3456V,6011-0000-0000-0004,passwd=hunter2,23 Lake Drive Hyderabad
+Vikram Singh,vikram.s@company.co.in,09912345678,6789 0123 4567,WXYZ07890A,3530-1113-3330-0000,access_token=ghp_xxxxxxxxxxxx,99 Sector Chandigarh
